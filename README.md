@@ -1,61 +1,75 @@
-# Lon Smith Roofing & Construction — premium demo rebuild
+# Lon Smith Roofing &amp; Construction &mdash; AI + 3D Demo Site
 
-A premium, AI-media-rich **demo rebuild** of Lon Smith Roofing & Construction's website. It is a
-concept redesign for demonstration, not the company's live site.
+A premium, AI-media-rich demo rebuild of Lon Smith Roofing &amp; Construction, Texas' #1 residential roof replacement company, founded in 1974.
 
-**Live demo:** https://lon-smith-roofing.vercel.app
+**Live demo:** https://lon-smith-roofing.vercel.app (goes live after deploy)
 
 ## What this is
-A multi-page, conversion-focused static site that reimagines a 50-year North Texas roofing brand
-(founded 1974) as a modern, fast, mobile-first experience — with their real services, real
-service areas, real Google reviews (linked back to Google), real certifications, and their real
-YouTube videos, combined with AI-generated media for hero and supporting imagery.
+
+A conceptual, high-polish rebuild of Lon Smith Roofing's web presence: multi-page, fully responsive, and rich with AI-generated and real brand media. It showcases the company's 50-year legacy, 100,000+ roofs replaced, A1 Certified Inspector program, 5-Step Re-Roof Process, and signature Roof for Vets program. This is a demo concept, not the company's live website.
 
 ## Features
-| Area | Detail |
-|------|--------|
-| Pages | Home, About, Services, Team, Projects, Videos, Reviews, Areas, Contact |
-| Google Reviews | Live-look widget using real reviews (4.7 / 511), each linking to the live Google profile |
-| Certifications | Animated marquee mirroring the badges the real site displays (no fabricated marks) |
-| Video | 4 real YouTube embeds (click-to-load) + AI clips; "Roof for Vets" story |
-| Lead tools | AI inspection assistant, instant estimate, 3D roof + damage map, before/after slider |
-| Responsive | Mobile-first; verified for phone, tablet, desktop; iOS + Android safe-area aware |
-| SEO / AEO | Per-page titles + meta, canonical, Open Graph + Twitter, RoofingContractor + FAQPage + BreadcrumbList JSON-LD, sitemap.xml, robots.txt, favicon |
+
+| Feature | Detail |
+|---|---|
+| Multi-page site | Home, About, Services, Team, Projects, Videos, Reviews, Areas, Contact |
+| Live-look Google Reviews | Real 4.7 / 511 rating and real reviews, linked to the company's live Google profile |
+| Certifications marquee | GAF Master Elite, Owens Corning Preferred, CertainTeed SELECT ShingleMaster, A1 Certified, RCAT, NTRCA, NRCA, BBB A+, DaVinci, America's Top 25 |
+| AI inspection assistant | Guided roof-triage chat that books a free inspection |
+| Instant estimate | Size and material ballpark range calculator |
+| 3D roof + damage map | Interactive hotspots and shingle-color preview |
+| Before/after slider | Drag-to-compare storm restoration |
+| YouTube videos | Four real Lon Smith videos via privacy-friendly click-to-load |
+| Roof for Vets | Dedicated section for the company's signature charity |
+| SEO + AEO | Per-page metadata, Open Graph, Twitter cards, JSON-LD (RoofingContractor, FAQPage, BreadcrumbList, VideoObject), sitemap, robots |
+| Responsive | Mobile, tablet, desktop, with iOS and Android passes |
 
 ## Tech
-Static HTML, CSS, and vanilla JS. Google Fonts only. No build step, no framework. Shared
-`assets/site.css` + `assets/site.js`. Deploys on Vercel as a zero-config static site.
 
-## Structure
+Static HTML, CSS, and vanilla JS. Google Fonts only (Zilla Slab + Hind). No build step, no framework. Opens by double-click and deploys on Vercel as a zero-config static site.
+
+## Project structure
+
 ```
 .
-├── index.html            # Home
-├── about.html            # 50-year story, Roof for Vets, legacy timeline
-├── services.html         # services, products, 5-step process, A1 program
-├── team.html             # leadership + crew
-├── projects.html         # before/after, gallery, 3D roof map
-├── videos.html           # real YouTube videos + AI clips
-├── reviews.html          # Google reviews wall
-├── areas.html            # North Texas service areas + map
-├── contact.html          # contact + Roof for Vets nomination
-├── assets/               # site.css, site.js
-├── media/                # images + videos (real + AI)
-├── sitemap.xml · robots.txt · favicon.png
-└── README.md
+├── index.html        Home
+├── about.html        50-year legacy + founder story + Roof for Vets
+├── services.html     Residential, commercial, hail, insurance, 5-step process
+├── team.html         Leadership + A1 Certified Inspectors
+├── projects.html     Before/after + project gallery
+├── videos.html       Real YouTube videos + AI brand reels
+├── reviews.html      Live-look Google Reviews widget
+├── areas.html        Dallas-Fort Worth service areas + offices
+├── contact.html      Contact info, form, FAQ
+├── assets/
+│   ├── site.css      Shared styles (royal blue + red roofline skin)
+│   ├── site.js       Shared interactions
+│   └── certs.js      Certifications marquee data
+├── media/            Images and videos (real + AI)
+├── robots.txt
+├── sitemap.xml
+├── favicon.png
+└── apple-touch-icon.png
 ```
 
 ## Run locally
-Open `index.html` by double-click, or serve the folder: `npx serve .`
+
+Open `index.html` in a browser, or serve the folder:
+
+```
+npx serve .
+```
 
 ## Deploy
-Vercel static deploy (zero config) — `vercel --prod` from this folder, or import the repo in the
-Vercel dashboard.
+
+Zero-config static deploy on Vercel. The folder root contains `index.html`, so Vercel serves it directly with no build step.
 
 ## Brand
-Royal blue + roofline red. Display **Zilla Slab**, body **Hind**. Radius scale 0 / 8 / 14 / 999.
 
-## Integrity
-Demo concept, not the company's live site. AI-generated people/imagery is labeled as such and
-should be replaced with real staff photos before any live use. Reviews shown are real and link to
-the company's live Google profile. Certifications mirror what the company publicly displays.
-Financing and exact warranty term are marked *verify*.
+- Royal blue `#1D3F8A`, deep navy `#14305F`, roofline red `#D5212C`, deep red `#AE1822`, cool off-white surface `#F1F3F8`
+- Display: Zilla Slab. Body: Hind.
+- Direction: a 50-year heritage built on Commitment to Excellence.
+
+## Integrity &amp; demo disclaimer
+
+This is a demo concept, not Lon Smith Roofing's live site. Team and people imagery is AI-generated and labeled as such; replace with real staff photos for a live deployment. All reviews shown are real, drawn from the company's public review profiles and linked to Google. Certifications shown are the company's own published credentials.

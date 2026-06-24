@@ -14,3 +14,4 @@ ASSET_USAGE_REPORT.md
 .DS_Store
 Thumbs.db
 *.log
+.vercel
